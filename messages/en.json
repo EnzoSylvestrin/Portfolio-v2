@@ -76,5 +76,9 @@
         "homeButton": "Back to Home",
         "backButton": "Go Back",
         "errorCode": "Error code"
+    },
+    "footer": {
+        "thanks": "Hope you enjoyed it.",
+        "tagline": "Ideas. Code. Product."
     }
 }

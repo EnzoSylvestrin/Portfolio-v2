@@ -1,5 +1,22 @@
 [
   {
+    "company": "Vobi",
+    "logo": "/experiences/vobi_logo.jpg",
+    "title": {
+      "pt": "Desenvolvedor Full Stack",
+      "en": "Full Stack Developer"
+    },
+    "date": {
+      "pt": "Fev 2026 - o momento",
+      "en": "Feb 2026 - Present"
+    },
+    "description": {
+      "pt": "Na [[Vobi|https://www.vobi.com.br]], plataforma de gestão de obras e projetos para construtoras, empresas de reforma, arquitetos e engenheiros, construí o [[Gerador de Documentos]] de ponta a ponta. Cada empresa monta [[documentos personalizados]] com a própria identidade, a partir de [[templates reutilizáveis]] preenchidos automaticamente com os dados da obra, do cliente e do orçamento: propostas, contratos e aditivos saem prontos em segundos, sem copiar e colar. Para fechar o ciclo, integrei a [[assinatura eletrônica de documentos]], então o contrato é gerado, enviado e assinado sem sair da plataforma.",
+      "en": "At [[Vobi|https://www.vobi.com.br]], a construction and project management platform for builders, renovation companies, architects and engineers, I built the [[Document Generator]] end to end. Each company creates [[custom documents]] with its own branding from [[reusable templates]] that are filled in automatically with project, client and budget data: proposals, contracts and amendments are ready in seconds, with no copy and paste. To close the loop, I integrated [[electronic document signing]], so a contract is generated, sent and signed without leaving the platform."
+    },
+    "skills": ["SaaS", "Document Generator", "Custom Templates", "E-signature", "Construtech", "Full Stack", "+"]
+  },
+  {
     "company": "Franquia Next Go Card",
     "logo": "/experiences/nextgocard_logo.jpg",
     "title": {
@@ -7,8 +24,8 @@
       "en": "Full Stack Developer - Mid-level"
     },
     "date": {
-      "pt": "Jul 2023 - o momento",
-      "en": "Jul 2023 - Present"
+      "pt": "Jul 2023 - Fev 2026",
+      "en": "Jul 2023 - Feb 2026"
     },
     "description": {
       "pt": "Minha jornada iniciou [[liderando o desenvolvimento do Programa de Fidelidade]] integrado ao app [[Next Go Orders|https://novo.nextgoorders.com/login]], criando um sistema de recompensas escalável. Com o crescimento, assumi a liderança técnica do [[NextGo Card|https://gruponextgo.com]] (AdonisJS), uma plataforma de gestão de benefícios que impacta hoje [[50k+ usuários mensais]]. Expandindo para o setor financeiro, atuei decisivamente no [[NextGo Pay|https://app.nextgopay.com/signin]], uma fintech robusta que processa mais de [[R$500k/mês]], garantindo segurança e alta disponibilidade. Paralelamente, atuo como Squad Solo no [[NextGo Saúde|https://nextgosaude.com]], mantendo e evoluindo uma plataforma completa de telemedicina que atende [[2k+ vidas]]. Mais recentemente, projetei e desenvolvi do zero o [[NGFlux|https://ngflux.gruponextgo.com]], sistema que gera [[anúncios e posts a partir de avaliações]] de clientes, automatizando o marketing na Meta com NestJS, Next.js e Docker.",
