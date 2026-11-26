@@ -78,7 +78,6 @@
         "errorCode": "Error code"
     },
     "footer": {
-        "thanks": "Hope you enjoyed it.",
-        "tagline": "Ideas. Code. Product."
+        "thanks": "Hope you enjoyed it."
     }
 }

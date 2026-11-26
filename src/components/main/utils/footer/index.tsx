@@ -27,11 +27,7 @@ export const Footer = () => {
         <SocialLinks variant="simple" iconSize="md" />
       </div>
 
-      <div className="pt-6 md:pt-10">
-        <p className="mb-4 md:mb-6 text-center text-xs font-semibold tracking-wide text-foreground/50">
-          {t("tagline")}
-        </p>
-
+      <div className="pt-4 md:pt-6">
         {/* Wordmark gigante, de ponta a ponta e cortado na base */}
         <div aria-hidden="true" className="@container w-full select-none overflow-hidden">
           <motion.p
@@ -39,7 +35,7 @@ export const Footer = () => {
             whileInView={{ y: 0, opacity: 1 }}
             viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
-            className="-mt-[9cqw] -mb-[8cqw] text-center text-[48cqw] font-bold lowercase leading-[0.8] tracking-[-0.07em] text-primary/[0.18] dark:text-primary/[0.22]"
+            className="-mt-[9cqw] -mb-[11cqw] text-center text-[48cqw] font-bold lowercase leading-[0.8] tracking-[-0.07em] text-primary/[0.18] dark:text-primary/[0.22]"
           >
             enzo
           </motion.p>
